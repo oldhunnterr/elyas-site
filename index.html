@@ -1,109 +1,127 @@
 <!doctype html>
-<html lang="en" class="dark">
+<html lang="ar" dir="rtl" class="paper-mode">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#17171a">
-  <title>ELYAS — Personal Profile</title>
+  <meta name="theme-color" content="#f4efdf">
+  <title>إمبراطورية يزيد — عدد ليلة الأحد</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="site-header" id="top">
-    <div class="header-inner">
-      <a class="brand" href="#top"><span lang="ar">ELYAS</span></a>
-      <nav class="top-nav" aria-label="Main navigation">
-        <a href="#overview">▣ Overview</a><a href="#focus">▤ Interests</a><a href="#projects">⚙ Projects</a><a href="#links">♟ Links</a>
-      </nav>
-      <div class="theme-switch" aria-label="Color theme"><button type="button" data-theme="light">☼ Light</button><button type="button" data-theme="dark" class="selected">☾ Dark</button></div>
+  <header class="newspaper-head" id="top">
+    <div class="head-meta"><span>عدد خاص</span><span>ليلة الأحد</span><span>صحيفة المجلس</span></div>
+    <div class="masthead-row">
+      <div class="masthead-seal"><b>إمبراطورية</b><strong>يزيد</strong><small>صوت المجلس</small></div>
+      <div class="masthead-title"><p>أخبار · سجال · أرشيف</p><h1>إمبراطورية يزيد</h1><span>تغطية خاصة من مجلس رجاجيل</span></div>
+      <figure class="masthead-avatar"><img src="assets/img/elyas-avatar.png" alt="افتار إلياس"><figcaption>عدد إلياس</figcaption></figure>
     </div>
+    <nav class="paper-nav" aria-label="تنقل الصحيفة">
+      <a href="#front">الواجهة</a><a href="#story">قصة الليلة</a><a href="#people">الشخصيات</a><a href="#archive">أرشيف المجلس</a><a href="#links">روابط</a>
+    </nav>
   </header>
 
-  <div class="top-ornament" aria-hidden="true"><img src="assets/img/divider-silverscroll.gif" alt=""></div>
+  <main class="paper" id="front">
+    <section class="front-headline" id="story">
+      <div class="headline-label"><span>العدد الرئيسي</span><span>سجال ليلة الأحد</span></div>
+      <h2>أرك ليلة الأحد</h2>
+      <p class="headline-deck">إلياس وأويس في قلب نقاش طويل، وتدخّل يزيد الأحمدي يختتم ليلة المجلس</p>
+    </section>
 
-  <main class="page-grid">
-    <div class="main-column">
-      <section class="intro-section" id="overview">
-        <h1 lang="ar" dir="rtl">ELYAS</h1>
-        <p class="tagline">only my weapon understands me</p>
-        <p class="eyebrow">ELYAS · [overview] · fuck the soscity · C++</p>
-        <div class="intro-panel">
-          <p>only my weapon understands me</p>
+    <div class="paper-columns">
+      <article class="lead-column">
+        <div class="byline"><img src="assets/img/elyas-avatar.png" alt="افتار إلياس"><div><strong>ملف إلياس</strong><small>رواية خاصة · ليلة الأحد</small></div></div>
+        <figure class="lead-photo"><img src="assets/news/yazid-pepsi.png" alt="يزيد الأحمدي يشرب البيبسي ويرتدي قبعة"><figcaption>يزيد الأحمدي يتابع النقاش — لقطة أرسلها إلياس</figcaption></figure>
+        <div class="lead-copy">
+          <p class="dropcap">تحوّل نقاش في مجلس إمبراطورية يزيد إلى سجال امتدّ لساعات. وبحسب رواية إلياس، بدأ الخلاف حول المواقف من رجال جزيرة العرب، ثم تصاعد الكلام بين إلياس وقاهر الأرواح.</p>
+          <p>انضم يزيد الأحمدي إلى النقاش، بقبعته وعلبة البيبسي، بينما حاول أويس التدخل برسائل قصيرة وهمسات لتهدئة الأجواء. ومع طول الليلة، انتقل الحوار بين المواقف والردود، وارتفعت حدّته قبل أن يصل إلى نهايته.</p>
+          <p>في ختام السجال، أعلن يزيد حظر SOSO، ووصف أنصار إلياس ما جرى بأنه انتصار للحق. كما طُرحت شعارات عن نصرة الذكور وطبقية جزيرة العرب، ثم انتهى النقاش بعد تدخل أويس.</p>
+          <p class="editor-note">هذه صياغة صحفية مستوحاة من رواية إلياس واللقطات المرسلة، وليست محضرًا مستقلًا أو حكمًا على المشاركين.</p>
         </div>
-        <div class="info-box">
-          <div class="legend">ELYAS.INFO</div>
-          <dl>
-            <div><dt>Name</dt><dd lang="ar" dir="rtl">ELYAS</dd></div>
-            <div><dt>Interests</dt><dd>only my weapon understands me</dd></div>
-            <div><dt>Focus</dt><dd class="gold">only my weapon understands me</dd></div>
-            <div><dt>Tools &amp; Languages</dt><dd class="badges"><span>fuck the soscity</span><span>C++</span><span>C#</span><span>Python</span><span>Node.js</span></dd></div>
-            <div><dt>Discord</dt><dd><button class="text-button copy-button" data-copy="zc2p">zc2p</button> <small>(copy)</small></dd></div>
-            <div><dt>he kinda like me</dt><dd><a href="https://www.youtube.com/watch?v=6nVjgncqjTk" target="_blank" rel="noreferrer">he kinda like me</a></dd></div>
-            <div><dt>Article about ELYAS</dt><dd><a href="https://en.wikipedia.org/wiki/Postal_(film)" target="_blank" rel="noreferrer">Article about ELYAS</a></dd></div>
-          </dl>
-        </div>
-      </section>
+        <div class="quote-box"><span>خلاصة الليلة</span><strong>نقاش حاد، همسات تهدئة، وقرار حظر أنهى المواجهة.</strong></div>
+      </article>
 
-      <div class="divider">··· ✧ ··· ✧ ··· ✧ ···</div>
-
-      <section id="focus" class="content-section">
-        <div class="section-heading"><h2 class="slogan-title">only my weapon understands me</h2><span class="slogan-note">only my weapon understands me</span></div>
-        <div class="focus-frame">
-          <article class="focus-card"><div class="card-title"><h3><img src="assets/img/icon-console.gif" alt=""> only</h3><span class="tag">01 / 03</span></div><div class="meta-grid"><div><small>PHRASE</small><b>only</b></div><div><small>POSITION</small><b>Part 1 of 3</b></div><div><small>WORDS</small><b>1</b></div></div><p>only</p><div class="chips"><span>only</span></div></article>
-          <article class="focus-card"><div class="card-title"><h3><img src="assets/img/icon-gear-gold.gif" alt=""> my weapon</h3><span class="tag">02 / 03</span></div><div class="meta-grid"><div><small>PHRASE</small><b>my weapon</b></div><div><small>POSITION</small><b>Part 2 of 3</b></div><div><small>WORDS</small><b>2</b></div></div><p>my weapon</p><div class="chips"><span>my</span><span>weapon</span></div></article>
-          <article class="focus-card"><div class="card-title"><h3><img src="assets/img/icon-shield.gif" alt=""> understands me</h3><span class="tag">03 / 03</span></div><div class="meta-grid"><div><small>PHRASE</small><b>understands me</b></div><div><small>POSITION</small><b>Part 3 of 3</b></div><div><small>WORDS</small><b>2</b></div></div><p>understands me</p><div class="chips"><span>understands</span><span>me</span></div></article>
-        </div>
-      </section>
-
-      <div class="divider">··· ✧ ··· ✧ ··· ✧ ···</div>
-
-      <section id="projects" class="content-section">
-        <div class="section-heading"><h2><img src="assets/img/icon-gear-gold.gif" alt=""> Projects</h2><span>POSTAL 2</span></div>
-        <p class="notice">مشروع ELYAS: POSTAL 2.</p>
-        <article class="project-card">
-          <header class="project-title"><div><strong>POSTAL 2</strong><small>Personal project</small></div><a href="https://www.youtube.com/watch?v=6nVjgncqjTk" target="_blank" rel="noreferrer">he kinda like me ↗</a></header>
-          <div class="meta-grid project-meta"><div><small>PROJECT</small><b>POSTAL 2</b></div><div><small>TYPE</small><b>To add</b></div><div><small>TOOLS</small><b>To add</b></div><div><small>STATUS</small><b>To add</b></div></div>
-          <p lang="ar" dir="rtl">POSTAL 2 — أضف وصفك وتفاصيل المشروع هنا.</p>
-          <div class="pipeline"><b>POSTAL 2:</b> تفاصيل المشروع هنا</div>
-          <ul class="feature-list"><li>POSTAL 2</li><li>أضف تفاصيلك هنا</li></ul>
-          <div class="project-foot"><span>POSTAL 2</span><a href="https://www.youtube.com/watch?v=6nVjgncqjTk" target="_blank" rel="noreferrer">he kinda like me</a></div>
+      <section class="middle-column" aria-label="تفاصيل جانبية">
+        <article class="brief-story">
+          <h3>يزيد يدخل على الخط</h3>
+          <figure><img src="assets/news/yazid-message.png" alt="لقطة من رسائل مجلس يزيد"><figcaption>رسائل من نقاش المجلس</figcaption></figure>
+          <p>بحسب ما رواه إلياس، انضم يزيد الأحمدي إلى الحوار خلال ذروة السجال، ثم اختُتمت الليلة بقرار حظر بحق SOSO.</p>
+        </article>
+        <article class="brief-story">
+          <h3>أويس يخفّف حدّة السجال</h3>
+          <figure><img src="assets/news/owais-profile.png" alt="لقطة لملف أويس في Discord"><figcaption>أويس كما يظهر في ملف Discord</figcaption></figure>
+          <p>تدخل أويس بعبارات قصيرة بين الأطراف. ومع مرور الوقت، هدأت الرسائل وانتهى النقاش الطويل.</p>
+        </article>
+        <article class="brief-story mini-ban">
+          <h3>إشعارات الحظر في الأرشيف</h3>
+          <div class="ban-pair"><img src="assets/news/soso-ban.png" alt="إشعار حظر SOSO"><img src="assets/news/long-ban.png" alt="إشعار حظر 7rboz لمدة 17 سنة"></div>
+          <p>تُظهر اللقطات المرسلة إشعارًا بحظر SOSO، ولقطة أخرى بمدة حظر 17 سنة لـ7rboz.</p>
         </article>
       </section>
 
-      <div class="divider">··· ✧ ··· ✧ ··· ✧ ···</div>
-
-      <section id="links" class="content-section links-section">
-        <div class="section-heading"><h2><img src="assets/img/deco-key.gif" alt=""> Links</h2><span>Video · Discord</span></div>
-        <a class="link-card" href="https://www.youtube.com/watch?v=6nVjgncqjTk" target="_blank" rel="noreferrer"><img src="assets/img/icon-pc.gif" alt=""><span><b>he kinda like me</b><small>YouTube video</small></span><span class="arrow">›</span></a>
-        <a class="link-card" href="assets/audio/found-it-around-japan.mp3" download="لقيتها حوالي اليابان.mp3"><img src="assets/img/icon-console.gif" alt=""><span><b>لقيتها حوالي اليابان</b><small>MP3 · full track</small></span><span class="arrow">↓</span></a>
-        <button class="link-card copy-button" data-copy="zc2p"><img src="assets/img/deco-key.gif" alt=""><span><b>Discord</b><small>zc2p — click to copy</small></span><span class="arrow">›</span></button>
-      </section>
+      <aside class="left-column">
+        <article class="side-story">
+          <span class="section-kicker">من ملف الليلة</span>
+          <h3>مواجهة بين إلياس وقاهر الأرواح</h3>
+          <p>امتدّ الخلاف إلى تبادل اتهامات شخصية. وفي هذه التغطية تُعرض الوقائع بوصفها رواية أحد أطراف النقاش، من دون اعتماد الاتهامات على أنها حقائق.</p>
+          <figure><img src="assets/news/qaher-profile.png" alt="لقطة لملف قاهر الأرواح في Discord"><figcaption>لقطة من الملف المرسل</figcaption></figure>
+        </article>
+        <article class="side-story">
+          <span class="section-kicker">في الواجهة</span>
+          <h3>«انتصار الحق» كما وصفه أنصار إلياس</h3>
+          <p>اعتبر مؤيدو إلياس أن نهاية النقاش رجّحت موقفهم، فيما بقيت تفاصيل الحوار موضع خلاف بين المشاركين.</p>
+        </article>
+        <article class="side-story small-record">
+          <h3>دفتر المجلس</h3>
+          <ul><li>المكان: مجلس رجاجيل</li><li>المناسبة: نقاش ليلة الأحد</li><li>المتدخل: أويس</li><li>المشروع المذكور: POSTAL 2</li></ul>
+        </article>
+      </aside>
     </div>
 
-    <aside class="sidebar" aria-label="Profile details">
-      <div class="portrait-frame"><img src="assets/img/elyas-avatar.png" alt="ELYAS"></div>
-      <section class="side-panel"><h3>only my weapon understands me</h3><a href="#focus">only</a><a href="#focus">my weapon</a><a href="#focus">understands me</a></section>
-      <section class="side-panel"><h3>⚙ Projects</h3><a href="#projects">POSTAL 2</a><p>مشروع ELYAS.</p></section>
-      <section class="side-panel"><h3>▣ Scope</h3><dl><div><dt>Motto</dt><dd>only my weapon understands me</dd></div><div><dt>Tools</dt><dd>C++ · C#</dd></div><div><dt>Languages</dt><dd>Python · Node.js</dd></div><div><dt>Phrase</dt><dd>fuck the soscity</dd></div><div><dt>Project</dt><dd>POSTAL 2</dd></div></dl></section>
-      <section class="side-panel"><h3>♟ Channels</h3><div class="chain">⛓ ⛓ ⛓ ⛓ ⛓ ⛓</div><a class="plain-link" href="https://www.youtube.com/watch?v=6nVjgncqjTk" target="_blank" rel="noreferrer">he kinda like me — YouTube</a><button class="text-button copy-button" data-copy="zc2p">zc2p — Discord (copy)</button></section>
-    </aside>
+    <section class="people-section" id="people">
+      <div class="section-head"><h2>وجوه من الحكاية</h2><span>شخصيات ليلة الأحد</span></div>
+      <div class="people-row">
+        <article class="person-card"><img src="assets/img/elyas-avatar.png" alt="افتار إلياس"><div><h3>إلياس</h3><p>صاحب الرواية ومحور النقاش.</p></div></article>
+        <article class="person-card"><img src="assets/news/yazid-pepsi.png" alt="يزيد الأحمدي"><div><h3>يزيد الأحمدي</h3><p>دخل النقاش وتولّى قرار الحظر بحسب الرواية.</p></div></article>
+        <article class="person-card"><img src="assets/news/owais-profile.png" alt="أويس"><div><h3>أويس</h3><p>تدخل برسائل وهمسات لتهدئة السجال.</p></div></article>
+        <article class="person-card"><img src="assets/news/qaher-profile.png" alt="قاهر الأرواح"><div><h3>قاهر الأرواح</h3><p>الطرف الآخر في المواجهة الكلامية.</p></div></article>
+      </div>
+    </section>
+
+    <section class="archive-section" id="archive">
+      <div class="section-head"><h2>أرشيف المجلس</h2><span>لقطات أُرسلت مع رواية الليلة</span></div>
+      <div class="archive-grid">
+        <figure><img src="assets/news/role-log.png" alt="إشعار حذف رسالة وتحديث رتبة"><figcaption>حذف رسالة وتحديث رتبة</figcaption></figure>
+        <figure><img src="assets/news/discussion-fragment.png" alt="مقتطف من النقاش"><figcaption>مقتطف من النقاش</figcaption></figure>
+        <figure><img src="assets/news/server-quote.png" alt="رسالة من مجلس رجاجيل"><figcaption>من مجلس رجاجيل</figcaption></figure>
+        <figure><img src="assets/news/argument-archive.png" alt="مجموعة لقطات من سجال المجلس"><figcaption>ملف السجال كما جُمع</figcaption></figure>
+        <figure><img src="assets/news/thread-reply.png" alt="ردود متتابعة في النقاش"><figcaption>ردود متتابعة</figcaption></figure>
+        <figure><img src="assets/news/elyas-discord.png" alt="ملف إلياس في Discord"><figcaption>ملف إلياس</figcaption></figure>
+        <figure><img src="assets/news/message-quote.png" alt="لقطة من رسالة متداولة"><figcaption>رسالة من الأرشيف</figcaption></figure>
+        <figure><img src="assets/news/soso-ban.png" alt="إشعار حظر"><figcaption>إشعار إداري</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="video-section">
+      <div class="section-head"><h2>لقطة مصوّرة</h2><span>من ملف ليلة الأحد</span></div>
+      <video controls preload="metadata" poster="assets/news/yazid-pepsi.png"><source src="assets/news/sunday-argument.mp4" type="video/mp4">متصفحك لا يدعم تشغيل الفيديو.</video>
+      <p>مقطع قصير أُرسل ضمن مواد القصة.</p>
+    </section>
+
+    <section class="paper-links" id="links">
+      <div class="section-head"><h2>روابط العدد</h2><span>من الصحيفة إلى الصفحة الشخصية</span></div>
+      <a href="https://oldhunnterr.github.io/elyas-site/" target="_blank" rel="noreferrer">صفحة إلياس</a>
+      <a href="https://www.youtube.com/watch?v=6nVjgncqjTk" target="_blank" rel="noreferrer">he kinda like me · YouTube</a>
+      <a href="https://en.wikipedia.org/wiki/Postal_(film)" target="_blank" rel="noreferrer">Article about ELYAS · POSTAL on Wikipedia</a>
+      <a href="assets/audio/found-it-around-japan.mp3" download="لقيتها حوالي اليابان.mp3">الأغنية: لقيتها حوالي اليابان</a>
+      <span>Discord: zc2p</span><span>المشروع: POSTAL 2</span>
+    </section>
   </main>
 
-  <footer class="site-footer">
-    <img class="footer-ornament" src="assets/img/divider-silver2.gif" alt="">
-    <nav aria-label="Footer navigation">[ <a href="#overview">Overview</a> | <a href="#focus">Focus</a> | <a href="#projects">Projects</a> | <a href="#links">Links</a> | <a href="#top">Top of page</a> ]</nav>
-    <p>ELYAS · only my weapon understands me · <a href="https://www.youtube.com/watch?v=6nVjgncqjTk" target="_blank" rel="noreferrer">he kinda like me</a></p>
-    <div class="footer-menu"><a href="#focus">INTERESTS</a><a href="#projects">POSTAL 2</a><a href="#links">LINKS</a></div>
-    <div class="status-bar"><span>▣ ELYAS</span><span>Discord: zc2p</span><span id="clock">00:00:00 UTC</span><span>local profile page</span></div>
-    <p class="local-note">Personal page recreation · edit the text, links and image files to make it yours.</p>
+  <footer class="paper-footer">
+    <div class="footer-title">إمبراطورية يزيد</div>
+    <p>عدد خاص · أُعدّ من الرواية والمواد التي أرسلها إلياس.</p>
+    <a href="#top">العودة إلى أعلى الصفحة ↑</a>
+    <div class="footer-audio"><strong>صوت العدد — لقيتها حوالي اليابان</strong><audio controls preload="none" src="assets/audio/found-it-around-japan.mp3">متصفحك لا يدعم تشغيل الصوت.</audio></div>
   </footer>
-
-  <aside class="music-deck" id="music" aria-label="Music player">
-    <div class="music-titlebar"><span>▣ ELYAS.AMP</span><button id="music-collapse" type="button" aria-label="Minimize music player">−</button></div>
-    <div class="music-body" id="music-body"><div class="music-overline">ELYAS · AUDIO DECK <small>LOCAL</small></div><a class="track-name" href="assets/audio/found-it-around-japan.mp3" target="_blank" rel="noreferrer">لقيتها حوالي اليابان ↗</a><div class="audio-help">MP3 · full track.</div><audio id="track" preload="none" src="assets/audio/found-it-around-japan.mp3"></audio><div class="player-controls"><button id="play-track" type="button" title="Play or pause">▶</button><button id="stop-track" type="button" title="Stop">■</button><input id="seek-track" type="range" min="0" max="100" value="0" aria-label="Track position"><span id="track-time">00:00</span></div><div class="volume-row"><span>VOL</span><input id="volume-track" type="range" min="0" max="100" value="75" aria-label="Volume"><span id="volume-label">75%</span></div></div>
-  </aside>
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="app.js"></script>
 </body>
 </html>
-
-

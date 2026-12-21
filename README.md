@@ -1,16 +1,12 @@
-# ELYAS — personal profile page
+# إمبراطورية يزيد — صحيفة ليلة الأحد
 
-Open `index.html` in a browser. The page uses the dark retro profile layout from the reference and is ready for edits.
+واجهة صحيفة عربية مستوحاة من الصورة المرجعية، مع ترويسة بارزة وأعمدة وأخبار جانبية وأرشيف للقطات.
 
-## Personalize it
+## تعديل المحتوى
 
-- Change the name, bio, skills, project text and links in `index.html`.
-- Replace `assets/img/elyas-avatar.png` with your portrait (keep the filename, or update the `src` in `index.html`).
-- Discord is shown as `zc2p` and the copy buttons copy that username. Add a Discord invite or profile URL later if you want a clickable Discord link.
-- The video link is set to the YouTube clip with the label “he kinda like me”.
-- The current MP3 is `assets/audio/found-it-around-japan.mp3`. Replace the file and track title in `index.html` to change the song.
-- Adjust colors, spacing and mobile layout in `styles.css`.
+- غيّر اسم الصحيفة والعناوين والنصوص في `index.html`.
+- غيّر الألوان وتوزيع الأعمدة في `styles.css`.
+- صور القصة موجودة في `assets/news/`، والصورة الشخصية في `assets/img/elyas-avatar.png`.
+- الأغنية الحالية `assets/audio/found-it-around-japan.mp3` وعنوانها الظاهر «لقيتها حوالي اليابان».
 
-The profile copy is a starter example. Replace it with details that represent you.
-
-
+التغطية مكتوبة من رواية إلياس والمواد التي أرسلها، ولا تعرض الاتهامات الشخصية على أنها حقائق مستقلة.
